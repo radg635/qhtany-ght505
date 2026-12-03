@@ -477,13 +477,6 @@ https://modsfire.com/a0W9E4KijC003lM
 
 
 
-https://www.mediafire.com/file/vbhni8ckrk3o0e4/lexsus.zip/file
-
-
-
-فتك
-https://modsfire.com/S594jXAy9oncwax
-
 
 
 
